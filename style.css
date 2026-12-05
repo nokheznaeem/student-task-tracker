@@ -23,3 +23,16 @@ h1 {
     border-radius: 5px;
     box-shadow: 0 2px 4px rgba(0,0,0,0.1);
 }
+
+.badge {
+    float: right;
+    padding: 3px 8px;
+    border-radius: 12px;
+    color: white;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.high { background-color: #e74c3c; }
+.medium { background-color: #f39c12; }
+.low { background-color: #2ecc71; }
